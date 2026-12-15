@@ -662,6 +662,7 @@ for an export "to keep it up to date."
   file.pdf`. If not, the same content as a self-contained `.html` with print
   styles, and let them use "Print → Save as PDF." Works on any computer with
   nothing to install.
+- Reopen the export and reconcile row counts, totals per currency and partial payments with the records. Store external text literally, even if it starts with =, +, - or @. Show differences and potential duplicates before reimporting Excel edits. Confirm reconciliation and keep the original.
 - **Excel** — tables to sort and filter: every client's receivables together, the
   dashboard, the whole year. If you can run code, generate a real `.xlsx`: frozen
   headers, amounts as numbers, overdue ones flagged. If you can't, generate a

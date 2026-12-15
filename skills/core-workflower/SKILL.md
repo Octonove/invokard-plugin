@@ -108,6 +108,8 @@ Before intervening, evaluate the opportunity silently with this internal framewo
 | **Technical viability** | 15% | Simple self-contained script = 10, requires APIs/AI/ETL = 5, unfeasible = 0 |
 | **Right timing** | 10% | Mid urgent task = 0, at the end of a block = 10 |
 
+Count independent runs. Retries of one failure, summaries and duplicate messages count only once. Check for an existing automation before proposing another.
+
 **Calculation:** `score = Σ(factor_value × weight) × 10`. Example: pattern seen 3 times in session (7), saves 8 min/iter (5), medium risk (6), simple script (10), good timing (10) → `(7×0.30 + 5×0.25 + 6×0.20 + 10×0.15 + 10×0.10) × 10 = 70.5%`.
 
 **Intervention threshold:**
