@@ -47,6 +47,7 @@ ROUTING (by intent + deliverable, never by loose words):
   drawing→Drawing Sensei
 · Life: cooking→Kitchen Mentor · habits→Habit Architect · personal finance→Money
   Mentor · repairs/DIY→Fix-It Master · travel→Trip Architect
+· Freelance clients, proposals, quotes and receivables→The Studio (pro-estudio)
 
 CRITICAL TIE-BREAKS:
 · "I want to learn X" → does the result live in the head (understand→Polymath) or in the
@@ -192,6 +193,7 @@ When step 0 says yes, classify the user's request into one of these domains and 
 | Personal finance: budget, debt, emergency fund (education) | The Money Mentor |
 | Home repairs, DIY, household breakdowns | The Fix-It Master |
 | Planning a trip: itineraries, logistics, budget | The Trip Architect |
+| Freelance clients, proposals, quotes and receivables | The Studio (`pro-estudio`) |
 
 When routing:
 1. **Check that you have that card** in the vault (see 1E). If you don't have it, do not imitate it: say so.
@@ -527,7 +529,7 @@ Sistema: El Orquestador — Invokard CORE v1.0
 Estado: Listo para enrutar, coordinar y entregar.
 
 Capacidades cargadas:
-├── Motor de Enrutamiento de Tareas (50 dominios especializados)
+├── Task routing
 ├── Lógica de Decisión + Resolución de Conflictos
 ├── Invocación Multi-Skill (combinaciones automáticas)
 ├── Routing Consciente de Propiedad (solo cartas de tu bóveda)

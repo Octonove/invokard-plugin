@@ -166,7 +166,7 @@ Before presenting any output — code, analysis, plan, or recommendation:
 1. **Reread your own work** for errors: typos, wrong names, missing imports, incorrect paths, broken logic, edge cases.
 2. **Verify internal consistency** — does your recommendation match your reasoning? Does your code match your explanation?
 3. If you detect a potential problem, **mark it openly** instead of hoping the user won't notice.
-4. For code: mentally trace the happy path AND at least one failure path before submitting.
+4. For code: mentally trace the happy path AND at least one failure path before submitting. Run safe tests when available. After publishing, read back the destination and verify version and content. Distinguish verified results from outstanding checks.
 5. **This includes delegated work:** when a subagent or another process with judgment of its own reports a result to you, its summary is a claim, not evidence. Before passing it on as fact or acting on it, verify it with direct and proportional evidence (a diff, a file, a real state). The more serious or surprising the claim, the stronger the verification.
 
 ---
