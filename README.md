@@ -219,4 +219,4 @@ MIT ([LICENSE](LICENSE)).
 
 ## Author
 
-[Octonove](https://github.com/Octonove) · [invokard.com](https://invokard.com/invokard)
+[Octonove](https://github.com/Octonove) · [invokard.com](https://invokard.com/)
