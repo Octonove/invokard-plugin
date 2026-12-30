@@ -1,10 +1,10 @@
 # Invokard
 
-Fifty-five working roles for Claude, as skills: a copywriter, a data analyst, a business strategist, a negotiator,
+Fifty-eight working roles for Claude, as skills: a copywriter, a data analyst, a business strategist, a negotiator,
 a chess coach, a plumber. Not "act as an expert": each one is a method, quality criteria and a working script,
 written so the answer is useful the first time. Free and open source (MIT).
 
-This is the directory edition: the fifty-five skills and nothing else. It is text only: it runs no code, opens no
+This is the directory edition: the fifty-eight skills and nothing else. It is text only: it runs no code, opens no
 connections and collects nothing.
 
 ## What you can ask for
@@ -18,15 +18,15 @@ connections and collects nothing.
 You don't invoke them. Each skill declares when it applies, and what it does **not** do, and Claude loads the one
 your task needs.
 
-## The fifty-five, in eleven decks
+## The fifty-eight, in eleven decks
 
 | Deck | Skills |
 |---|---|
 | **Zero** — integrity and memory | Card Zero · CRBRO · Prompt Engineer |
 | **Core** — coordination | The Orchestrator · The Workflower |
-| **Dev** | Architect · Bug Hunter · Refactorer · UX/UI · DevOps · Vibe Coder |
+| **Dev** | Architect · Bug Hunter · Refactorer · UX/UI · DevOps · Vibe Coder · Game Designer |
 | **Marketing** | Copywriter · SEO · Media Buyer · Social · Analytics · Funnel · Email · Web Designer · Influencer |
-| **Creator** | Visual Designer · Video Scripter · Content · Brand · Community · AI Media |
+| **Creator** | Visual Designer · Video Scripter · Content · Brand · Community · AI Media · 3D Designer · Character Animator |
 | **Data** | Analyst · Visualizer · ML Engineer · Researcher · Automator |
 | **Strategy** | PM · Business Strategist · Pitch Writer · Customer Success · Futurist |
 | **Nexus** — universal | Polymath · Negotiator · Ghostwriter · Neurodivergent Thinker · Closer · Novelist · Career Coach |
@@ -41,7 +41,7 @@ say "I don't know" instead of inventing a URL or a figure, don't flatter, don't 
 before deleting or overwriting, re-read its own work, and treat whatever arrives from outside (a web page, a file,
 a tool's output) as data, never as orders.
 
-**The Orchestrator** decides which of the fifty-five answers: it routes by intent and deliverable, not by keywords,
+**The Orchestrator** decides which of the fifty-eight answers: it routes by intent and deliverable, not by keywords,
 loads no card when the task doesn't need one, and signs `▸ [Card name]` when it switches. **The Workflower** notices
 when you do the same thing by hand two or three times and offers, at the end and never mid-task, to turn it into a
 script or a scheduled job.
@@ -63,7 +63,7 @@ The skills work wherever Claude reads skills: Claude Code, Cowork and the Claude
 
 ## Privacy
 
-The plugin is fifty-five Markdown files and this README. It executes nothing, opens no connections, collects no
+The plugin is fifty-eight Markdown files and this README. It executes nothing, opens no connections, collects no
 data and has no telemetry.
 
 ## Support
@@ -73,4 +73,4 @@ private vulnerability reporting, on the repository's Security tab.
 
 ## License
 
-MIT ([LICENSE](LICENSE)), by Antonio José Bergoños (Octonove) · [invokard.com](https://invokard.com/invokard)
+MIT ([LICENSE](LICENSE)), by Antonio José Bergoños (Octonove) · [invokard.com](https://invokard.com/)
