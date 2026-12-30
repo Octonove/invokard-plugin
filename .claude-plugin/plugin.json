@@ -1,13 +1,13 @@
 {
   "name": "invokard",
   "displayName": "Invokard",
-  "version": "1.2.0",
-  "description": "Fifty-five working roles, agent-aware routing that spends smaller models on mechanical work, and CRBRO persistent memory. Free.",
+  "version": "1.3.0",
+  "description": "Fifty-eight working roles, agent-aware routing that spends smaller models on mechanical work, and CRBRO persistent memory. Free.",
   "author": {
     "name": "Octonove",
     "url": "https://github.com/Octonove"
   },
-  "homepage": "https://invokard.com/invokard",
+  "homepage": "https://invokard.com/",
   "repository": "https://github.com/Octonove/invokard-plugin",
   "license": "MIT",
   "keywords": [

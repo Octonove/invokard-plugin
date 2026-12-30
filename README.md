@@ -1,6 +1,6 @@
 # Invokard
 
-Fifty-five working roles for Claude, the rules that decide which one answers, and a
+Fifty-eight working roles for Claude, the rules that decide which one answers, and a
 memory that survives between sessions. One install, free, nothing to sign up for.
 
 ```bash
@@ -28,7 +28,7 @@ Or in USDC. Send **USDC only** and **only on the network shown**; on any other n
 Four things, each with a different job. It helps to know which is which, because
 they fail in different ways and not all of them reach every surface.
 
-### 1. Fifty-five skills — the specialists
+### 1. Fifty-eight skills — the specialists
 
 A skill is a substantial, structured instruction set—sized for the job, not padded to
 hit a word count—that turns
@@ -46,9 +46,9 @@ They are grouped in eleven decks:
 |---|---|
 | **Zero** — integrity and memory | Card Zero · CRBRO · Prompt Engineer |
 | **Core** — coordination | The Orchestrator · The Workflower |
-| **Dev** | Architect · Bug Hunter · Refactorer · UX/UI · DevOps · Vibe Coder |
+| **Dev** | Architect · Bug Hunter · Refactorer · UX/UI · DevOps · Vibe Coder · Game Designer |
 | **Marketing** | Copywriter · SEO · Media Buyer · Social · Analytics · Funnel · Email · Web Designer · Influencer |
-| **Creator** | Visual Designer · Video Scripter · Content · Brand · Community · AI Media |
+| **Creator** | Visual Designer · Video Scripter · Content · Brand · Community · AI Media · 3D Designer · Character Animator |
 | **Data** | Analyst · Visualizer · ML Engineer · Researcher · Automator |
 | **Strategy** | PM · Business Strategist · Pitch Writer · Customer Success · Futurist |
 | **Nexus** — universal | Polymath · Negotiator · Ghostwriter · Neurodivergent Thinker · Closer · Novelist · Career Coach |
@@ -75,10 +75,10 @@ These load automatically when a session starts (a `SessionStart` hook), so you n
 have to remember them. Hooks run in Claude Code and Cowork, not in chat: see
 [What works where](#what-works-where).
 
-**The Orchestrator** decides which of the fifty-five answers. It routes by intent and
+**The Orchestrator** decides which of the fifty-eight answers. It routes by intent and
 deliverable, not by keywords; it refuses to load a card when the task doesn't need one;
 and it signs `▸ [Card name]` when it switches, so you always know who is talking. With
-fifty-five options, this is what keeps routing sharp instead of guessy. It also starts
+fifty-eight options, this is what keeps routing sharp instead of guessy. It also starts
 with **zero agents by default**. When delegation is genuinely useful, it chooses how many
 agents to launch and assigns mechanical work to smaller models, bounded analysis to a
 mid-tier model, and coding or consequential decisions to the session model. Every agent
@@ -147,7 +147,7 @@ programs need a computer to run on; hooks are not executed everywhere.
 
 | | Claude Code (terminal, or the Code tab in Claude Desktop) | Claude Desktop, Chat tab | Cowork | claude.ai in the browser |
 |---|---|---|---|---|
-| The 55 skills | ✅ | ✅ | ✅ | ✅ |
+| The 58 skills | ✅ | ✅ | ✅ | ✅ |
 | Always-on rules (hook) | ✅ | ❌ hooks are greyed out in chat | ✅ | ❌ hooks are greyed out in chat |
 | CRBRO memory | ✅ | ✅ | ❌ needs a remote server | ❌ needs a remote server |
 
@@ -156,7 +156,7 @@ not as a permanent floor. In the browser you also go without the memory.
 
 ## Invokard in Codex, Cursor and Gemini CLI
 
-The 55 cards reach any MCP client — Codex, Cursor, Gemini CLI, or anything
+The 58 cards reach any MCP client — Codex, Cursor, Gemini CLI, or anything
 else that speaks Model Context Protocol — through
 [`invokard-mcp`](https://www.npmjs.com/package/invokard-mcp), a separate,
 install-it-yourself server: it has no hook and no editor integration of its
@@ -209,7 +209,7 @@ There is no telemetry anywhere in this plugin.
 ## Directory edition
 
 Anthropic's directory accepts hooks, local MCP servers and scripts only from organizations it has verified, so
-the `directory` branch carries an edition with the fifty-five skills alone (text only). It is built from `main`
+the `directory` branch carries an edition with the fifty-eight skills alone (text only). It is built from `main`
 by `tools/directory_edition.py` on every push (`.github/workflows/directory-edition.yml`): edit `main`, never
 that branch.
 

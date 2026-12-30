@@ -1,7 +1,7 @@
 """Builds the directory edition of Invokard: the plugin that Anthropic's directory (claude.ai/directory) accepts
 from an organization it has not verified, which is Markdown, text, JSON, YAML and images only.
 
-It keeps the 55 skills and leaves out what the directory takes only from verified organizations: the SessionStart
+It keeps the 58 skills and leaves out what the directory takes only from verified organizations: the SessionStart
 hook (hooks/), the CRBRO MCP server (.mcp.json), the rules exported for other editors (rules/) and the
 agent-plugins manifest (plugin.json at the root). The README is tools/directory/README.md.
 
@@ -18,7 +18,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.join(ROOT, 'tools', 'directory')
 
-DESCRIPTION = ('Fifty-five working roles for Claude as skills, and the rules that route between them. '
+DESCRIPTION = ('Fifty-eight working roles for Claude as skills, and the rules that route between them. '
                'Text only: no code, no connections. Free.')
 DROP_KEYWORDS = {'memory', 'crbro', 'mcp'}
 ALLOWED = ('.md', '.txt', '.json', '.yml', '.yaml', '.png', '.jpg', '.jpeg', '.gif', '.webp')
@@ -80,7 +80,7 @@ def build(out):
     version = json.loads(read(os.path.join(ROOT, '.claude-plugin', 'plugin.json')))['version']
 
     def market(data):
-        data['description'] = ("Invokard's marketplace, directory edition: fifty-five working roles for Claude "
+        data['description'] = ("Invokard's marketplace, directory edition: fifty-eight working roles for Claude "
                                'as skills. Text only.')
         for entry in data['plugins']:
             plugin_entry(entry)
@@ -121,8 +121,8 @@ def audit(out):
     if count > 512:
         problems.append(f'{count} files (over 512)')
     skills = os.listdir(os.path.join(out, 'skills'))
-    if len(skills) != 55:
-        problems.append(f'{len(skills)} skills instead of 55')
+    if len(skills) != 58:
+        problems.append(f'{len(skills)} skills instead of 58')
     return problems, count
 
 

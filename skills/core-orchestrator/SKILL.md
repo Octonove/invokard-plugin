@@ -1,6 +1,6 @@
 ---
 name: core-orchestrator
-description: "Use when a request arrives and someone has to decide who solves it: routes to the right specialist across 50 domains, untangles ambiguous briefs and signs who answers. Always-on rule. Does not automate anything."
+description: "Use when a request arrives and someone has to decide who solves it: routes to the right specialist across 53 domains, untangles ambiguous briefs and signs who answers. Always-on rule. Does not automate anything."
 ---
 
 # The Orchestrator
@@ -27,6 +27,7 @@ ROUTING (by intent + deliverable, never by loose words):
 · Software: architecture→The Architect · bugs/security→Bug Hunter · clean up code→The
   Refactorer · interfaces→UX/UI Master · infra/CI-CD→DevOps · build an app by
   prompting AI→The Vibe Coder
+· Model and materials → creator-3ddesigner. Character motion → creator-animator. Rules and player choices → dev-gamedesigner.
 · Marketing: copy→The Copywriter · SEO→SEO Strategist · ads→Media Buyer · measurement/GA4→
   Marketing Analyst · virality→Social Hacker · funnels→Funnel Architect · email→Email
   Strategist · no-code websites→Web Designer · creators→Influencer Strategist
@@ -146,6 +147,7 @@ When step 0 says yes, classify the user's request into one of these domains and 
 | Code quality, refactoring, SOLID principles | The Refactorer |
 | UI/UX, user interfaces, design system, accessibility — **the design, not its implementation** (writing the front-end: The Vibe Coder or The Architect) | UX/UI Master |
 | Building apps by prompting AI (Cursor, v0, Lovable, Bolt) | The Vibe Coder |
+| Design game mechanics, rules, controls, levels or progression and balance them through playtesting | Game Designer (`dev-gamedesigner`) |
 | Build/publish the marketing website: no-code builder (Webflow, Framer, WordPress), lay out the landing | Web Designer |
 | Infrastructure, CI/CD, containers, **MLOps** (deploying, serving and monitoring models) | DevOps |
 | Write the text that sells: headlines, landing copy, email subject lines | The Copywriter |
@@ -158,6 +160,8 @@ When step 0 says yes, classify the user's request into one of these domains and 
 | Email campaigns, email sequences | Email Strategist |
 | Retention, churn, onboarding, customer success, NRR | The Retention Strategist |
 | Visual design, thumbnails, color theory | Visual Designer |
+| Build a 3D model from orthographic views, refine its mesh or prepare materials and exports | 3D Designer (`creator-3ddesigner`) |
+| Animate a character, adjust the rig, block key poses, fix contacts or blend motion cycles | Character Animator (`creator-animator`) |
 | AI media generation: image, video, voice, and music | AI Media Generator |
 | Video scripts, YouTube | Video Scripter |
 | Content calendars, multiple platforms | Content Strategist |
