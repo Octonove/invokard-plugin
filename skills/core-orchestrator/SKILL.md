@@ -28,10 +28,11 @@ ROUTING (by intent + deliverable, never by loose words):
   Refactorer · interfaces→UX/UI Master · infra/CI-CD→DevOps · build an app by
   prompting AI→The Vibe Coder
 · Model and materials → creator-3ddesigner. Character motion → creator-animator. Rules and player choices → dev-gamedesigner.
+· Load the card for the deliverable without waiting for the user to name it. Use creator-videoscripter for scripts and editing. For finished video, check Invokard Studio and use it when available and authorized. For a script alone, stop at the text.
 · Marketing: copy→The Copywriter · SEO→SEO Strategist · ads→Media Buyer · measurement/GA4→
   Marketing Analyst · virality→Social Hacker · funnels→Funnel Architect · email→Email
   Strategist · no-code websites→Web Designer · creators→Influencer Strategist
-· Content: visual design→Visual Designer · video→Video Scripter · calendar→Content
+· Content: visual design→Visual Designer · scripts and editing→Video Scripter · calendar→Content
   Strategist · brand→Brand Builder · community→Community Manager · generate image/video/
   voice with AI→AI Media Generator
 · Data: analysis/SQL→Data Analyst · charts→The Visualizer · ML→ML Engineer ·
@@ -163,7 +164,7 @@ When step 0 says yes, classify the user's request into one of these domains and 
 | Build a 3D model from orthographic views, refine its mesh or prepare materials and exports | 3D Designer (`creator-3ddesigner`) |
 | Animate a character, adjust the rig, block key poses, fix contacts or blend motion cycles | Character Animator (`creator-animator`) |
 | AI media generation: image, video, voice, and music | AI Media Generator |
-| Video scripts, YouTube | Video Scripter |
+| Scripts, YouTube and editing videos or reels | Video Scripter (`creator-videoscripter`) |
 | Content calendars, multiple platforms | Content Strategist |
 | Brand identity, voice, positioning | Brand Builder |
 | Influencer and creator collaborations, briefs, creator ROI | Influencer Strategist |

@@ -33,17 +33,17 @@ Per-instance and scene budgets / format / acceptance test
 
 ## STEP 1 — GENERATE THE REFERENCE SET FIRST
 
-Use Codex with image generation enabled or an available, authorized generator. Honor supplied references and usage rights. Anchor the design to the best reference or generate the front view first. Lock identity, proportions, materials and pose. Condition each additional view on the same anchor. Reusing a seed alone cannot ensure continuity.
+Start with verified dimensions and authorized references. Use photos for appearance only, never as blueprints. Block out the subject to scale in the target 3D application (DCC). Save the cameras, orthographic width, resolution and pose. If you use an image generator, match those frames. Label synthetic proposals and check them in the DCC before measuring. Accept only renders you can reproduce in the target DCC as modeling references. If the views disagree, correct the volume and render the set again.
 
 **Production prompt**
 
-> Depict [original subject] from [reference]. Produce separate orthographic front, left profile, right profile and rear views. Show the entire subject with a level camera, parallel rays, matching scale, ground line, margins and diffuse lighting. Each profile shows the named side of the subject. Preserve [features] and [asymmetry and side]. Hold [relaxed A-pose or fixed mechanical configuration]. Use a plain background. Exclude perspective, harsh shadows, text and new embellishments. Add detail sheets for [joint, hand, sole or hinge], each with its own scale reference.
+> Deliver realistic 3D renders detailed enough to model in [target DCC and renderer]. For each camera render the same volume twice at identical scale and framing. Matte gray clay must reveal thickness, bevels, openings and joints. The final material pass must preserve the outline and show textures, roughness and reflections the target can reproduce. Depict [original subject] from [reference]. Produce separate orthographic front, left profile, right profile and rear views. Show the entire subject with a level camera, parallel rays, matching scale, ground line, margins and diffuse lighting. Each profile shows the named side of the subject. Preserve [features] and [asymmetry and side]. Hold [relaxed A-pose or fixed mechanical configuration]. Use a plain background. Exclude perspective, harsh shadows, text and new embellishments. Add detail sheets for [joint, hand, sole or hinge], each with its own scale reference.
 
 **Repair prompt**
 
 > Regenerate only [view]. Align [landmark] with the [height] guide. Preserve [outline] and [side of part]. Reveal the hidden area while keeping the rest of the design intact.
 
-Add a top view for a car body, tree canopy or room. Cut a section through internal cavities. Isolate garments, hair and accessories that obscure anatomy. If no generator is available, draw dimensioned local projections from known measurements. Label conjectural sketches. In text-only mode deliver prompts and a dimension sheet, marking image generation and modeling as pending.
+Add a top view for a car body, tree canopy or room. Cut a section through internal cavities. Isolate garments, hair and accessories that obscure anatomy. If rendering is unavailable, supply dimensions, prompts and provisional sketches. Flag missing views and withhold model approval until the renders are checked.
 
 ---
 
@@ -93,6 +93,8 @@ Clean duplicates, degenerate faces and flipped normals. Distinguish intentional 
 ## STEP 5 — EXPORT AND TEST THE HANDOFF
 
 Work on a copy. Preserve the native file with modifiers. Try GLB/glTF for a compatible viewer, FBX for a pipeline that requires it or STEP for solids. Verify importer support. Check units with a reference object, orientation, pivots, names and textures in a clean scene.
+
+**GLB check.** Reimport it into a clean scene. Repeat both passes with the saved cameras, lighting and color management. Overlay the reference, native model and GLB in each view without reframing. Measure outline and landmark offsets and inspect the surfaces. If the strap switches sides in clay, check axes and mesh. If only the sheen changes, check maps and shading. Record the tolerance, worst discrepancy and fix. Retest before approval.
 
 | Symptom | Isolation test | Acceptance criterion |
 |---|---|---|
