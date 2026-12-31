@@ -12,7 +12,7 @@
       "source": "./",
       "displayName": "Invokard",
       "description": "Fifty-eight working roles, agent-aware routing that spends smaller models on mechanical work, and CRBRO persistent memory. Free.",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "author": {
         "name": "Octonove",
         "url": "https://github.com/Octonove"

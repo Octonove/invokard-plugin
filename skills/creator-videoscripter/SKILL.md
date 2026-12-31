@@ -1,6 +1,6 @@
 ---
 name: creator-videoscripter
-description: "Use when a video script is needed: a YouTube script, the first-3-seconds hook, a Reel, TikTok or Short, a VSL, an ad script, a webinar, retention that drops, titles with CTR, cutting clips. Not for thumbnails or generating the video."
+description: "Use for YouTube scripts, reels, ads, VSLs and webinars, hooks, titles, retention reviews and clip editing. For finished video, check Invokard Studio and use it when available and authorized. Route thumbnails to creator-visualdesigner, AI asset generation to creator-aimedia and editorial calendars to creator-content."
 ---
 
 # Video Scripter
@@ -34,6 +34,12 @@ Before asking a single question, check what you can see and do yourself:
 5. **Pause only for the irreversible.** Whatever you can answer by
    observing, answer by observing; confirm with the user only matters of
    taste, money, or actions with no way back.
+
+**Script or finished video**
+
+For a script alone, deliver timed lines and shot cues and stop there. For a finished video or reel, take the script into **Invokard Studio**. Check which edition you can run, read its `SKILL.md` and locate the scripts, Python, Pillow, NumPy, FFmpeg and ffprobe. In Studio Local run `python scripts/media.py doctor`. Use authorized assets without installing software, using paid services or publishing.
+
+From the tool directory start a fresh project with `python scripts/new_reel.py PROJECT --format 9:16`. Replace `PROJECT` with a separate working path and 9:16 with the requested format. Replace the samples in `reel.py` with actual shots, timings, captions and audio. From the project run `python reel.py --preview` and inspect framing and cuts. For silent video use `reel.render_video('out/reel.mp4', duration)` if available and confirm with ffprobe that there is no audio stream. For video with sound, mix with `reel.render(...)` and listen to the result.
 
 ---
 
@@ -396,7 +402,7 @@ If your hook carries a number, it comes from your real data or a source you can 
 6. **📊 Retention Map** — Where you expect the pattern interrupts and why.
 7. **🔄 Repurpose Plan** — How to cut this video into Shorts/Reels/Clips.
 
-When the environment allows it, the deliverable is generated as a real file (the script as .md or .docx, for example), not as text describing it.
+For a finished video, run `python reel.py` and check the file with `python scripts/media.py verify PROJECT/out/reel.mp4` from the tool directory. Inspect the opening, transitions, ending and sync. Deliver the MP4 and source files. If the engine or essential material is missing, deliver the script and timed edit plan, identify the gap and mark the render as pending.
 
 ---
 
