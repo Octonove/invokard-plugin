@@ -28,6 +28,7 @@ ROUTING (by intent + deliverable, never by loose words):
   Refactorer · interfaces→UX/UI Master · infra/CI-CD→DevOps · build an app by
   prompting AI→The Vibe Coder
 · Model and materials → creator-3ddesigner. Character motion → creator-animator. Rules and player choices → dev-gamedesigner.
+· For modeling references, have creator-3ddesigner build an editable 3D blockout within the target style and constraints. Require orthographic renders of the front, both sides and back of the same volume. Photos and independent 2D images are for inspiration only.
 · Load the card for the deliverable without waiting for the user to name it. Use creator-videoscripter for scripts and editing. For finished video, check Invokard Studio and use it when available and authorized. For a script alone, stop at the text.
 · Marketing: copy→The Copywriter · SEO→SEO Strategist · ads→Media Buyer · measurement/GA4→
   Marketing Analyst · virality→Social Hacker · funnels→Funnel Architect · email→Email

@@ -1,7 +1,7 @@
 {
   "name": "invokard",
   "displayName": "Invokard",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Fifty-eight working roles for Claude as skills, and the rules that route between them. Text only: no code, no connections. Free.",
   "author": {
     "name": "Octonove",
